@@ -14,6 +14,24 @@
         <platform>all</platform>
     </extension>
 </addon>
+<addon id="plugin.audio.sverigesradio" name="Sveriges Radio" version="0.4.2" provider-name="Eget projekt">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>audio</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="sv_SE">Lyssna på Sveriges Radio i Kodi</summary>
+        <description lang="sv_SE">Livekanaler, lokal P4, kategorier, sökfunktion, lokala favoriter, nu spelas, cache-rensning och lokal cache.</description>
+        <platform>all</platform>
+        <license>MIT</license>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
 <addon id="plugin.video.svtplay" name="Svt Play" version="0.8.3" provider-name="ALGI">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
