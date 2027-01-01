@@ -6,39 +6,29 @@ Officiellt Kodi-repository för ALGI:s tillägg, med automatiska uppdateringar d
 
 
 
-\## Tillgängliga tillägg
+Tillgängliga tillägg
 
-\* \*\*Svt Play (`plugin.video.svtplay`)\*\* – Fristående videotillägg för SVT Play med stöd för `inputstream.adaptive` (DASH/HLS), undertextval, live-kanaler samt lokal historik (\*Fortsätta titta\*) och favoriter.
+Svt Play  – Fristående videotillägg för SVT Play med stöd för `inputstream.adaptive` (DASH/HLS), undertextval, live-kanaler samt lokal historik (\*Fortsätta titta\*) och favoriter.
+Sveriges Radio - Fristående videotillägg för att lyssna på Sveriges Radios kanaler.
 
 
+Installation
 
-\## Installation
+1. Ladda ner den senaste releasen.
 
-1\. Ladda ner den senaste \*\*`repository.algi-1.0.0.zip`\*\* under \[\*\*Releases\*\*](https://github.com/ALGI27/repository.algi/releases).
+2. Öppna Kodi och gå till Tillägg → Installera från zip-fil och välj den nedladdade filen.
 
-2\. Öppna \*\*Kodi\*\* och gå till \*\*Tillägg → Installera från zip-fil\*\* och välj den nedladdade filen.
+3. Gå sedan till Tillägg → Installera från förråd → ALGI Repository.
 
-&#x20;  \*(Om Kodi frågar om okända källor behöver du tillåta det i inställningarna.)\*
-
-3\. Gå sedan till \*\*Tillägg → Installera från förråd → ALGI Repository\*\*.
-
-4\. Välj \*\*Videotillägg → Svt Play\*\* och klicka på \*\*Installera\*\*.
+4. Installera tillägg
 
 
 
-\## Uppdateringar
+Uppdateringar
 
-När du väl installerat \*\*ALGI Repository\*\* sköts framtida uppdateringar av installerade tillägg automatiskt av Kodi.
-
-
-
-\## Källkod \& problemrapportering
-
-\* \*\*Svt Play:\*\* \[ALGI27/plugin.video.svtplay](https://github.com/ALGI27/plugin.video.svtplay)
+När du väl installerat ALGI Repository sköts framtida uppdateringar av installerade tillägg automatiskt av Kodi.
 
 
 
-\---
-
-\*Detta repository och tillhörande tillägg är fristående hobbyprojekt och har ingen koppling till SVT.\*
+Detta repository och tillhörande tillägg är fristående hobbyprojekt och har ingen koppling till SVT eller Sveriges Radio
 
